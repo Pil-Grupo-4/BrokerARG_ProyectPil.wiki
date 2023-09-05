@@ -1,6 +1,6 @@
 Somos el Grupo numero 4 y somos los creadores de la pagina Broker Arg, esta plataforma te permite poder "invertir" tu dinero, los usuarios podran ver los movimiento de su dinero y podran ver las modificaciones de las monedas.
 
-### Los desarrolladores en este grupo son: 
+### Los desarrolladores de este proyecto son: 
 * Rodrigo ARANDA ( Scrum Master) https://github.com/rodrigoargfth
 * Ivo GARRAZA https://github.com/IvoGarraza
 * Joaquin COLOMAR https://github.com/JoaColomar
