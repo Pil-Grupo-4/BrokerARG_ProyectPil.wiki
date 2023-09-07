@@ -13,6 +13,9 @@ Somos el Grupo numero 4 y somos los creadores de la pagina Broker Arg, esta plat
 
 ## Aqui esta el enlace donde se encuentra nuestro Backlog
 `https://docs.google.com/spreadsheets/d/1KS5a_Oz8Yh34g03FZAOzOK1ADfanHFHV/edit#gid=1014978083`
+
 ## Los Resultados de nuestra pagina
 
+
+![](https://www.canva.com/design/DAFtsZtaeKM/eBjRZtaaPlJa3BUqbSVUZg/edit?ui=eyJHIjp7fX0)
 
