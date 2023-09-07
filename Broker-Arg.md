@@ -17,5 +17,3 @@ Somos el Grupo numero 4 y somos los creadores de la pagina Broker Arg, esta plat
 ## Los Resultados de nuestra pagina
 
 
-![](https://www.canva.com/design/DAFtsZtaeKM/eBjRZtaaPlJa3BUqbSVUZg/edit?ui=eyJHIjp7fX0)
-
